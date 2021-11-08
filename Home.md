@@ -19,6 +19,7 @@ Više reči se odvaja crticom.
 
 ### Conventional Commits
 
+- Napomena: prefixi feat: i fix: se automatski dodaju pri kreiranja komita u zavisnosti od grane na kojoj se nalaze. U nastavku je opisana konvencija.
 - Nazivi commit-a treba da poštuju konvenciju.
 
 - ```
